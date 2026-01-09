@@ -1,0 +1,37 @@
+meta {
+  name: Update Users by ID
+  type: http
+  seq: 1
+}
+
+patch {
+  url: {{HOST}}/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "id": 4,
+      "nombre": "Pizza Nueva01",
+      "tipo": "Clásica",
+      "descripcion": "Pizza con salsa de tomate, mozzarella y albahaca fresca.",
+      "precio": 32,
+      "precio_venta": 36,
+      "es_novedad": true,
+      "es_favorito": true
+  }
+}
+
+body:form-urlencoded {
+  available: false
+}
+
+body:multipart-form {
+  available: false @contentType(boolean)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,16 @@
+opencollection: 1.0.0
+info:
+  name: "Microservicios"
+  type: workspace
+
+collections:
+  - name: "Servicio-Productos"
+    path: "collections/Servicio-Productos"
+  - name: "Servicio-Logistica"
+    path: "collections/Servicio-Logistica"
+  - name: "Servicio-Usuarios"
+    path: "collections/Servicio-Usuarios"
+
+specs:
+
+docs: ''

@@ -1,0 +1,20 @@
+meta {
+  name: Find Users
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{HOST}}/users
+  body: none
+  auth: inherit
+}
+
+vars:pre-request {
+  LOCALHOST: http://localhost:3000/api
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

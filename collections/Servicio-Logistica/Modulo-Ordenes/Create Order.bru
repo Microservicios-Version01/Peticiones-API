@@ -1,0 +1,45 @@
+meta {
+  name: Create Order
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{HOST}}/orders
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "items": [
+      {
+        "productoId": 2,
+        "cantidad": 2
+      },
+      {
+        "productoId": 3,
+        "cantidad": 4
+      },
+      {
+        "productoId": 4,
+        "cantidad": 5
+      }
+    ]
+  }
+}
+
+body:form-urlencoded {
+  name: mouse
+  price: 15.22
+}
+
+body:multipart-form {
+  name: mouse
+  value: 250
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

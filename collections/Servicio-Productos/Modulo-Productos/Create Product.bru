@@ -1,0 +1,38 @@
+meta {
+  name: Create Product
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{HOST}}/products
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nombre": "Pizza nueva",
+    "tipo": "Pizza",
+    "descripcion": "Pizza creada",
+    "precio": 42.00,
+    "es_novedad": true,
+    "es_favorito": false,
+    "disponible" : true
+  }
+}
+
+body:form-urlencoded {
+  name: mouse
+  price: 15.22
+}
+
+body:multipart-form {
+  name: mouse
+  value: 250
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

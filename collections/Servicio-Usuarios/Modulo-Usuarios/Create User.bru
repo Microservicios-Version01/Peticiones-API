@@ -1,0 +1,38 @@
+meta {
+  name: Create User
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{HOST}}/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nombre": "Gnocchi al Pesto",
+    "tipo": "Pasta",
+    "descripcion": "Gnocchi de papa artesanales con salsa de albahaca fresca, piñones y queso pecorino.",
+    "precio": 38.00,
+    "precio_venta": 47.00,
+    "es_novedad": true,
+    "es_favorito": false
+  }
+}
+
+body:form-urlencoded {
+  name: mouse
+  price: 15.22
+}
+
+body:multipart-form {
+  name: mouse
+  value: 250
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

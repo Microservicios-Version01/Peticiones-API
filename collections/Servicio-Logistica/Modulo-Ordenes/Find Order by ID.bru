@@ -1,0 +1,16 @@
+meta {
+  name: Find Order by ID
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{HOST}}/orders/2c21928b-068d-42a6-8758-610419e826cd
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
